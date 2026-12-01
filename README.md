@@ -1,0 +1,21 @@
+# Visual CV
+
+A one-page visual CV: thirteen years running end-to-end clinical outsourcing for
+assigned trials, Phase I to Phase IV, across pharma and CROs, and the AI and
+process work built alongside it.
+
+**Live page:** https://chaitukotaru12.github.io/visual-cv/
+
+The page is a single self-contained `index.html` file — no build step, no
+dependencies beyond a Google Fonts stylesheet.
+
+## What is on it
+
+- A timeline of roles with the portfolio size and dates for each.
+- The process improvements that stuck, with their measured results.
+- Self-initiated pieces of work, each with the problem, what was built and
+  what came out: ProPa (contract-to-invoice control), ABIA, VCTA, the AAH
+  operating model and a seamless end-to-end flow target state.
+- Qualifications and capabilities.
+
+Prototype results come from synthetic data. Figures for portfolio size and savings are as stated in my CV.
