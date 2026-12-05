@@ -1,0 +1,326 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="Chaitanya Kotaru - clinical sourcing, contracting and supplier governance in pharma and CROs, and self-built AI and process work.">
+<style>
+html{color-scheme:light dark}
+body{margin:0;font:14px/1.5 system-ui,sans-serif}
+img{max-width:100%}
+[hidden]{display:none!important}
+:root{padding-left:env(safe-area-inset-left,0);padding-right:env(safe-area-inset-right,0)}
+</style>
+</head>
+<body>
+<title>Chaitanya Kotaru Pathway</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE work, everyday
+   IDEA an engineering datasheet for a career: one spine, measured outputs, exact panels
+   PICTURE a full-width pathway spine, 2014 to now, with role stations on top and self-built projects branching below
+   COLOUR cobalt #1240e0 lead, white ground, black ink, pale #eef2ff zones
+   TYPE Space Grotesk 600 display + Inter text
+   LAYOUT laptop: narrow title strip with four figures right, then the spine band full width, then role panels and project panels in grids; phone: title, spine scrolls sideways, panels stack */
+:root{color-scheme:light dark;
+--bg:light-dark(#ffffff,#0a0d18);
+--ink:light-dark(#0d1117,#e8ecf6);
+--mute:light-dark(#4d5666,#9aa4ba);
+--line:light-dark(#d2d8e6,#242a3d);
+--zone:light-dark(#eef2ff,#131828);
+--blue:light-dark(#1240e0,#6f8dff);
+--blue-soft:light-dark(#dbe3ff,#1b2a52);
+--amb:light-dark(#8a4b00,#f0b25a);
+--surf:light-dark(#fbfcff,#101524)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip;margin:0}
+h1,h2,h3,.dsp{font-family:"Space Grotesk",Inter,sans-serif;letter-spacing:-.02em;line-height:1.05;margin:0}
+.band{padding-block:clamp(26px,3.4vw,54px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1240px;margin:0 auto}
+a{color:var(--blue)}
+.strip{background:var(--blue);color:#fff;margin-top:calc(-1*env(safe-area-inset-top,0px));padding-top:calc(env(safe-area-inset-top,0px) + clamp(26px,3.4vw,54px))}
+.strip a{color:#fff}
+.head{display:grid;gap:22px;align-items:end}
+@media(min-width:900px){.head{grid-template-columns:1.25fr 1fr}}
+h1{font-size:clamp(32px,4.6vw,52px);font-weight:700}
+.sub{margin:10px 0 0;font-size:17px;max-width:46ch;color:#dbe3ff}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(9em,1fr));gap:14px 20px}
+.kpi b{display:block;font-family:"Space Grotesk";font-size:clamp(24px,3vw,34px);font-weight:600;white-space:nowrap}
+.kpi span{display:block;font-size:13px;color:#cbd6ff;line-height:1.3;margin-top:2px}
+.lead{font-size:13px;text-transform:none;color:#cbd6ff;margin:0 0 6px}
+h2{font-size:clamp(22px,2.6vw,30px);font-weight:600}
+.note{font-size:13px;color:var(--mute)}
+.axislab{font-size:12px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--blue);margin:0 0 10px}
+.axislab.amber{color:var(--amb)}
+.tl{display:grid;gap:8px}
+.tlrow{display:grid;grid-template-columns:minmax(0,296px) minmax(0,1fr);gap:18px;align-items:center}
+.tllab b{display:block;font-family:"Space Grotesk",Inter,sans-serif;font-size:16px;font-weight:600;line-height:1.2}
+.tllab span{display:block;font-size:13.5px;color:var(--mute);line-height:1.35;margin-top:1px}
+.tllab em{display:block;font-style:normal;font-size:12.5px;color:var(--blue);font-weight:600;margin-top:2px;font-variant-numeric:tabular-nums}
+.track{position:relative;height:34px;background:var(--zone);border:1px solid var(--line)}
+.bar{position:absolute;top:5px;bottom:5px;background:var(--blue);display:block}
+.axis{align-items:start}
+.spantrack{background:none;border:0;height:34px}
+.spantrack s{position:absolute;left:2%;right:.6%;top:17px;height:12px;border:2px solid var(--blue);border-bottom:0;text-decoration:none;display:block}
+.spantrack u{position:absolute;left:0;right:0;top:2px;text-align:center;font-size:13px;font-weight:600;color:var(--blue);text-decoration:none}
+.spantrack u b{background:var(--bg);padding:0 10px;font-family:"Space Grotesk",Inter,sans-serif}
+.axistrack{background:none;border:0;border-top:2px solid var(--blue);height:26px}
+.axistrack u{position:absolute;top:6px;transform:translateX(-50%);font-size:11.5px;color:var(--mute);text-decoration:none;font-variant-numeric:tabular-nums}
+.pgrid{display:grid;gap:10px;grid-template-columns:repeat(auto-fit,minmax(168px,1fr))}
+.pcard{border:1px solid var(--line);border-top:3px solid var(--amb);background:var(--surf);padding:12px 14px}
+.pcard em{display:block;font-style:normal;font-size:12px;font-weight:600;color:var(--amb);font-variant-numeric:tabular-nums}
+.pcard b{display:block;font-family:"Space Grotesk",Inter,sans-serif;font-size:16.5px;font-weight:600;margin-top:3px}
+.pcard span{display:block;font-size:13.5px;color:var(--mute);line-height:1.35;margin-top:3px}
+@media(max-width:700px){.tlrow{grid-template-columns:1fr;gap:6px}.track{height:20px}.tlrow.axis{gap:0}.axistrack u:nth-child(even){display:none}}
+.scroll{overflow-x:auto}
+.grid{display:grid;gap:14px}
+@media(min-width:760px){.grid.two{grid-template-columns:1fr 1fr}.grid.three{grid-template-columns:repeat(3,1fr)}}
+.panel{background:var(--surf);border:1px solid var(--line);padding:16px 16px 18px}
+.panel h3{font-size:18px;font-weight:600}
+.panel .when{font-size:13px;color:var(--blue);font-weight:600;margin:0 0 6px}
+.panel ul{margin:10px 0 0;padding-left:18px}
+.panel li{margin:4px 0}
+.tag{display:inline-block;font-size:12px;font-weight:600;background:var(--zone);color:var(--blue);border:1px solid var(--blue-soft);padding:2px 7px;margin:0 6px 6px 0}
+.proj{background:var(--zone);border:1px solid var(--line);padding:16px}
+.proj h3{font-size:19px;font-weight:600;margin-bottom:8px}
+.proj dt{font-size:12px;font-weight:600;color:var(--mute);margin-top:10px}
+.proj dd{margin:2px 0 0}
+.proj dl{margin:0}
+table{border-collapse:collapse;width:100%;font-size:14px}
+th,td{text-align:left;padding:8px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-weight:600;font-size:13px;color:var(--mute)}
+.num{font-variant-numeric:tabular-nums;white-space:nowrap}
+.zone{background:var(--zone)}
+.proj.feature{grid-column:1/-1;background:var(--surf);border-top:3px solid var(--blue)}
+.proj.feature .new{display:inline-block;font-size:12px;font-weight:600;color:#fff;background:var(--blue);padding:2px 8px;margin-bottom:8px}
+@media(min-width:900px){.proj.feature dl{display:grid;grid-template-columns:repeat(3,1fr);gap:0 22px}.proj.feature dt{grid-row:1}.proj.feature dd{grid-row:2}}
+.pcard.new{border-top-color:var(--blue)}.pcard.new em{color:var(--blue)}
+footer{border-top:1px solid var(--line);font-size:14px}
+@media(max-width:600px){table{font-size:13px}th,td{padding:6px 4px}}
+</style>
+
+<section class="band strip">
+<div class="wrap head">
+<div>
+<p class="lead">Digital CV · clinical outsourcing, supplier governance, team leadership</p>
+<h1>Chaitanya Kotaru</h1>
+<p class="sub">More than thirteen years in strategic sourcing and pharmaceutical outsourcing across global pharma and CROs, running clinical outsourcing as a category-management function — and now building AI agents that do the same work under human control, starting with a Payment Specialist Agent for CRO invoice review.</p>
+</div>
+<div class="kpis">
+<div class="kpi"><b>13+ yrs</b><span>in clinical outsourcing and contracting, 2014 to 2026</span></div>
+<div class="kpi"><b>~$189M</b><span>third-party portfolio owned at Bristol Myers Squibb</span></div>
+<div class="kpi"><b>~$7.89M</b><span>savings delivered FY 2026 (~$4.89M FY 2025)</span></div>
+<div class="kpi"><b>43</b><span>Phase I–IV studies, 29 active and 14 in close-out</span></div>
+<div class="kpi"><b>25+</b><span>suppliers governed across eight service categories</span></div>
+<div class="kpi"><b>5+ yrs</b><span>line-managing specialist teams, 2021 to 2026</span></div>
+</div>
+</div>
+</section>
+
+<section class="band">
+<div class="wrap">
+<h2>One pathway: the day job, and what I built alongside it</h2>
+<p class="note" style="margin:8px 0 18px">The bars are employment. The cards underneath are self-initiated — prototypes, models and training built outside any employer, on synthetic data.</p>
+<p class="axislab">Roles</p>
+<div class="tl">
+<div class="tlrow"><div class="tllab"></div><div class="track spantrack"><s></s><u><b>13+ years across four organisations · Oct 2014 – Nov 2026</b></u></div></div>
+<div class="tlrow"><div class="tllab"><b>Bristol Myers Squibb</b><span>Senior Manager, Outsourcing · line manager · ~$189M portfolio</span><em>Nov 2024 – Nov 2026</em></div><div class="track"><i class="bar" style="left:82.6%;width:16.8%"></i></div></div>
+<div class="tlrow"><div class="tllab"><b>ICON plc</b><span>Supervisor, Client Contracts · team of 8 · $22M</span><em>Jan 2024 – Oct 2024</em></div><div class="track"><i class="bar" style="left:76%;width:6.6%"></i></div></div>
+<div class="tlrow"><div class="tllab"><b>Syneos Health</b><span>Manager, Global R&amp;D Contracts · team of 6+</span><em>Jul 2021 – Dec 2023</em></div><div class="track"><i class="bar" style="left:56%;width:20%"></i></div></div>
+<div class="tlrow"><div class="tllab"><b>Syneos Health</b><span>Contracts Analyst / Specialist · $90M+</span><em>Apr 2017 – Jun 2021</em></div><div class="track"><i class="bar" style="left:22%;width:34%"></i></div></div>
+<div class="tlrow"><div class="tllab"><b>IQVIA RDS</b><span>Senior Clinical Process Associate</span><em>Oct 2014 – Mar 2017</em></div><div class="track"><i class="bar" style="left:2%;width:20%"></i></div></div>
+<div class="tlrow axis"><div class="tllab"></div><div class="track axistrack">
+<u style="left:4%">2015</u><u style="left:12%">2016</u><u style="left:20%">2017</u><u style="left:28%">2018</u><u style="left:36%">2019</u><u style="left:44%">2020</u><u style="left:52%">2021</u><u style="left:60%">2022</u><u style="left:68%">2023</u><u style="left:76%">2024</u><u style="left:84%">2025</u><u style="left:92%">2026</u>
+</div></div>
+</div>
+<p class="axislab amber" style="margin-top:26px">Self-built, alongside the job</p>
+<div class="pgrid">
+<div class="pcard"><em>2025</em><b>ProPa</b><span>Contract-to-invoice control prototype</span></div>
+<div class="pcard"><em>2026</em><b>ABIA</b><span>Analytics with built-in validation</span></div>
+<div class="pcard"><em>2026</em><b>VCTA</b><span>Trial design simulation</span></div>
+<div class="pcard"><em>2026</em><b>AAH model</b><span>59 activities classified</span></div>
+<div class="pcard"><em>2026</em><b>Seamless flow</b><span>12 stages into 5, one contract ID</span></div>
+<div class="pcard new"><em>Dec 2026 · latest</em><b>Payment Specialist Agent</b><span>CRO invoice review with RAG, MCP and Claude</span></div>
+</div>
+</div>
+</section>
+
+<section class="band zone">
+<div class="wrap">
+<h2>The track record</h2>
+<div class="grid two" style="margin-top:16px">
+<div class="panel">
+<p class="when">Nov 2024 – Nov 2026 · Bristol Myers Squibb, Hyderabad</p>
+<h3>Senior Manager (Line Management), Outsourcing — Global Trial Operations</h3>
+<ul>
+<li>Lead clinical outsourcing as a category-management function: end-to-end sourcing, commercial discussions, supplier oversight and financial control across a ~$189M portfolio in a regulated GxP setting.</li>
+<li>Delivered ~$7.89M (FY 2026) through three levers — ~$2.89M direct reduction from renegotiation and commercial term optimisation, ~$3.92M avoided through FMV benchmarking, early budget challenge and pricing scrutiny, ~$1.08M recovered after invoice reconciliation found billing discrepancies.</li>
+<li>Manage 43 Phase I to IV studies (29 active, 14 in close-out) with invoice audit, unit reconciliation and financial close-out.</li>
+<li>Assess and mitigate outsourcing risk across continuity, quality, financial, compliance and GxP dimensions; run structured KPI and SLA reviews with corrective actions.</li>
+<li>Develop sourcing strategy with R&amp;D, Procurement, Legal and Supply Chain, and deliver capability training on outsourcing policy, contract compliance and sourcing standards.</li>
+<li>Line-manage a team of Sourcing Specialists: work allocation and performance appraisals, keeping workload balanced and aligned with business priorities.</li>
+</ul>
+<p style="margin:12px 0 0"><span class="tag">IMPACT / Salesforce</span><span class="tag">Icertis CLM</span></p>
+</div>
+<div class="panel">
+<p class="when">Jan 2024 – Oct 2024 · ICON plc, Bengaluru</p>
+<h3>Supervisor (Line Management) — Global R&amp;D Client Contracts Management</h3>
+<ul>
+<li>Managed a $22M global R&amp;D contract portfolio across SOWs, standalone agreements, start-up agreements, change orders and amendments.</li>
+<li>Sole designated Finance approver for APAC FSP contracts, with independent commercial approval authority up to $250K.</li>
+<li>Designed RPA- and chatbot-enabled approaches to contract review to cut repetitive effort and cycle time.</li>
+<li>Negotiated terms with Legal, Sales and clients across service agreements, letters of intent, start-up agreements and change orders.</li>
+<li>Line-managed a team of eight contract specialists: training, workload allocation, performance management and delivery against quarterly metrics.</li>
+</ul>
+</div>
+<div class="panel">
+<p class="when">Jul 2021 – Dec 2023 · Syneos Health, Hyderabad</p>
+<h3>Manager (Line Management) — Global R&amp;D Contracts</h3>
+<ul>
+<li>Line-managed a team of six or more contract specialists across India and Argentina, delivering global clinical study contracting on time and to quality.</li>
+<li>Streamlined approval workflows, cutting turnaround by one business day; supported Salesforce CRM automation testing with IT.</li>
+<li>Converted a new client opportunity into an executed agreement and a pipeline of follow-on projects.</li>
+</ul>
+</div>
+<div class="panel">
+<p class="when">Apr 2017 – Jun 2021 · Syneos Health · 2014 – 2017 · IQVIA RDS</p>
+<h3>Contracts Analyst / Specialist, then Senior Clinical Process Associate</h3>
+<ul>
+<li>Negotiated service agreements, work orders, change orders, SUWOs and start-up agreements with their budgets, across a cross-therapeutic portfolio exceeding $90M.</li>
+<li>Supported EU and APAC proposal development: clinical RFP coordination, protocol and budget review, cross-functional input and proposal timeline tracking.</li>
+<li>At IQVIA, negotiated clinical trial agreements and study budgets directly with investigative sites.</li>
+</ul>
+</div>
+</div>
+<div class="panel" style="margin-top:14px">
+<h3>Process improvements that stuck</h3>
+<div class="scroll"><table>
+<tr><th>Change</th><th>Result</th></tr>
+<tr><td>Approval workflow redesign, Syneos</td><td>Contract approval turnaround cut by one business day</td></tr>
+<tr><td>Salesforce CRM automation testing with IT, Syneos</td><td>Workflow automation taken from concept into tested delivery</td></tr>
+<tr><td>RPA- and chatbot-enabled contract review, ICON</td><td>Designed to cut repetitive review effort and cycle time</td></tr>
+<tr><td>Invoice reconciliation, BMS</td><td class="num">~$1.08M recovered from billing discrepancies</td></tr>
+<tr><td>FMV benchmarking and early budget challenge, BMS</td><td class="num">~$3.92M cost avoided</td></tr>
+</table></div>
+</div>
+<div class="panel" style="margin-top:14px">
+<h3>The vendor ecosystem I govern at BMS</h3>
+<p class="note" style="margin:6px 0 10px">Eight service categories, 25+ suppliers, sourced and governed end to end.</p>
+<div class="scroll"><table class="stack">
+<thead><tr><th>Service category</th><th>Key strategic suppliers</th></tr></thead>
+<tbody>
+<tr><td data-l="Category">CROs</td><td data-l="Suppliers">IQVIA, Labcorp, Syneos, ICON, InVentiv Health, PPD, Parexel</td></tr>
+<tr><td data-l="Category">Central labs</td><td data-l="Suppliers">Labcorp, Q2 Solutions, Eurofins, PPD, IQVIA Labs, ICON Central Labs</td></tr>
+<tr><td data-l="Category">Specialty labs</td><td data-l="Suppliers">Metabolon, CellCarta, Olink</td></tr>
+<tr><td data-l="Category">eCOA</td><td data-l="Suppliers">Signant Health, CRF Health, RWS, TransPerfect, Clario</td></tr>
+<tr><td data-l="Category">Imaging</td><td data-l="Suppliers">Clario</td></tr>
+<tr><td data-l="Category">Cardiac services</td><td data-l="Suppliers">Clario, ICON, IQVIA, Medidata</td></tr>
+<tr><td data-l="Category">Patient reimbursement</td><td data-l="Suppliers">Greenphire, Clincierge</td></tr>
+<tr><td data-l="Category">Site payments</td><td data-l="Suppliers">IQVIA</td></tr>
+</tbody>
+</table></div>
+</div>
+</div>
+</section>
+
+<section class="band">
+<div class="wrap">
+<h2>Built, not just proposed</h2>
+<p class="note" style="margin:8px 0 16px">Self-initiated work, the latest first. Each one states the problem, what was built and what came out. Everything runs on synthetic data. None of this is employer work.</p>
+
+<div class="grid two">
+<div class="proj feature">
+<span class="new">Latest · Dec 2026</span>
+<h3>Payment Specialist Agent — AI review of CRO invoices against the contracts</h3>
+<dl>
+<dt>Problem</dt><dd>Rule checks can flag an invoice line, but they cannot tell whether an executed change order or an MSA clause makes it payable. A rules-only process holds valid invoices and gives no clause to back a dispute.</dd>
+<dt>Built</dt><dd>An agent that reviews CRO and clinical vendor invoices the way an outsourcing analyst does: it checks each line against the PO, SOW budget and rate card, then reads the MSAs, SOWs and change orders before recommending pay, partial pay or dispute, citing the clause behind each one. Contract search is RAG over clause-level chunks; the invoice and contract tools are served through an MCP server; Claude runs the review loop. A person approves every payment decision.</dd>
+<dt>Outcome</dt><dd>On a synthetic set of 50 invoice lines and 13 contracts, rules flag 8 lines worth USD 42,543. Read against the contracts, two are payable under executed change orders, one is a partial pay capped by the MSA rate, and five are disputed, including one resting on an unsigned draft change order. That releases USD 16,436 a rules-only check would hold. It is the first agent in my proposed Source-to-Contract and Contract-to-Pay redesign of the outsourcing role.</dd>
+</dl>
+<p style="margin:12px 0 0"><span class="tag">RAG</span><span class="tag">MCP server</span><span class="tag">Claude agent</span><span class="tag">Human approval</span><span class="tag">Python</span></p>
+<p style="margin:6px 0 0"><a href="https://github.com/chaitukotaru12/payment-specialist-agent">github.com/chaitukotaru12/payment-specialist-agent</a></p>
+</div>
+
+<div class="proj">
+<h3>ProPa — contract-to-invoice control</h3>
+<dl>
+<dt>Problem</dt><dd>Invoices are checked against a PO total, so over-billing on a single contract line passes unnoticed.</dd>
+<dt>Built</dt><dd>A prototype that detects the budget grid in a contract, assigns a permanent Digital Contract ID to every line, then locks and fingerprints the grid. Vendor invoice lines are mapped back to those IDs by description, unit price and unit type, with every match explained. A vendor-facing intake screen allows billing only against contracted lines and remaining units. Spend splits into paid, approved-unpaid, awaiting approval and remaining.</dd>
+<dt>Outcome</dt><dd>A sample invoice that passes a PO-level check fails line-level validation: two lines over contract, one price variance, one out-of-contract charge. Uncertain matches need human confirmation; denials need a reason the vendor sees; every action is timestamped.</dd>
+</dl>
+<p style="margin:12px 0 0"><a href="https://github.com/chaitukotaru12/propa-prototype">github.com/chaitukotaru12/propa-prototype</a></p>
+</div>
+
+<div class="proj">
+<h3>AAH operating model for clinical sourcing</h3>
+<dl>
+<dt>Problem</dt><dd>"Use AI in sourcing" is unactionable until someone says which activities a machine may run, which it may only prepare, and which must stay human.</dd>
+<dt>Built</dt><dd>A framework — Automation, Augmentation, Human Window — applied activity by activity across the eight areas of a CRO/pharma clinical sourcing function, with ProPa mapped underneath as the control layer. An interactive model with an As-Is / To-Be toggle and click-through detail on every activity.</dd>
+<dt>Outcome</dt><dd>59 activities classified: 25 Automation, 18 Augmentation, 16 Human Window, plus a new AI Oversight &amp; Control area. 28 activities map to a ProPa module. Classifications are proposals for domain-expert sign-off, and counts are activities, not effort.</dd>
+</dl>
+<p style="margin:12px 0 0"><a href="https://claude.ai/artifact/22thQDkn14Z2ksdBqKkkYZ">Open the model</a></p>
+</div>
+
+<div class="proj">
+<h3>Seamless clinical sourcing target state</h3>
+<dl>
+<dt>Problem</dt><dd>Value leaks where one team's output becomes another's input: clinical language (sites, patients, visits) is re-keyed into commercial language (units, rates, milestones) by hand.</dd>
+<dt>Built</dt><dd>A target operating state in which today's twelve source-to-pay stages collapse into five flows on one spine: a Digital Contract ID per budget line, carried from protocol to KPI. Enablers set out for data, systems, governance and GxP oversight.</dd>
+<dt>Outcome</dt><dd>21 redesigned steps — 9 Automation, 6 Augmentation, 6 Human Window — with the human decision points named in each flow. The value calculator uses editable illustrative assumptions, not benchmarks, and treats released capacity as time rather than headcount.</dd>
+</dl>
+<p style="margin:12px 0 0"><a href="https://claude.ai/artifact/486pDVykmwtTj2dyUYrkk1">Open the target state</a></p>
+</div>
+
+<div class="proj">
+<h3>Two more tools, and the underpinning</h3>
+<dl>
+<dt>ABIA — analytics with built-in validation</dt><dd>A reporting workflow where questions on commercial data are answered by deterministic calculation rather than generated text, then validated before any output is issued, running locally so no data leaves the machine.</dd>
+<dt>VCTA — virtual clinical trial agent</dt><dd>Simulates trial designs with virtual patients to surface design red flags before enrolment. On a published Phase II ulcerative colitis protocol it reproduced the stated 83% power and showed it falling to about 18% under response rates seen in comparable trials.</dd>
+<dt>AI readiness course</dt><dd>A six-module self-study course on LLMs, agentic systems, the ML lifecycle, evaluation and data readiness, with a reusable 18-criterion readiness scorecard — <a href="https://claude.ai/artifact/Ac3WXsG2UC7Q5uq2fVj4SU">open it</a>.</dd>
+<dt>Role in each</dt><dd>Scoped the business problem, process logic, control rules and acceptance criteria, then reviewed outputs against them. Working demonstrators produced with AI-assisted development tools.</dd>
+</dl>
+</div>
+</div>
+</div>
+</section>
+
+<section class="band zone">
+<div class="wrap grid two">
+<div>
+<h2>Qualifications</h2>
+<div class="scroll"><table style="margin-top:10px">
+<tr><td>Strategic Digital Leadership Programme — Indian School of Business</td><td class="num">2026</td></tr>
+<tr><td>MSc Pharmaceutical Sciences — Edinburgh Napier University</td><td class="num">2013</td></tr>
+<tr><td>BSc Pharmacy — Dr. M.G.R. Medical University</td><td class="num">2010</td></tr>
+<tr><td>AI Data Strategy: Data Procurement and Storage</td><td class="num">2026</td></tr>
+<tr><td>AI Procurement: Evaluating and Adopting AI Vendors</td><td class="num">2026</td></tr>
+<tr><td>Strategic Partnerships Certification — PMI</td><td class="num">2025</td></tr>
+<tr><td>Negotiation Professional Certificate — ANI</td><td class="num">2025</td></tr>
+<tr><td>GCP Certificate — Barnett</td><td class="num">2024</td></tr>
+</table></div>
+</div>
+<div>
+<h2>What I do</h2>
+<div class="grid" style="margin-top:10px">
+<div class="panel"><h3>Clinical outsourcing</h3><p style="margin:6px 0 0">Clinical outsourcing run as category management, Phase I to IV: sourcing strategy and playbooks, RFP and competitive tendering, supplier evaluation and selection, market intelligence and benchmarking, delivery oversight and financial close-out.</p></div>
+<div class="panel"><h3>Commercial control</h3><p style="margin:6px 0 0">Contract lifecycle (MSA, SOW, change orders), negotiation and commercial governance, cost reduction, avoidance and recovery, invoice reconciliation, portfolio reporting, SOX audit coordination.</p></div>
+<div class="panel"><h3>Line management</h3><p style="margin:6px 0 0">Five-plus years leading specialist teams across three organisations: Sourcing Specialists at BMS, eight contract specialists at ICON, six or more across India and Argentina at Syneos. Work allocation, training, performance management and appraisals, delivery against quarterly metrics.</p></div>
+<div class="panel"><h3>Supplier governance</h3><p style="margin:6px 0 0">Supplier relationship management, KPI and SLA performance and business reviews with corrective-action tracking, outsourcing risk across continuity, quality, financial, compliance and GxP/GMP.</p></div>
+<div class="panel"><h3>AI-enabled redesign</h3><p style="margin:6px 0 0">Process and requirements analysis, AAH classification, agent and control design, data-readiness assessment, acceptance criteria and evaluation, prototype specification. Hands-on with RAG over contracts, MCP tool servers and Claude-based agents with human approval steps.</p></div>
+</div>
+</div>
+</div>
+</section>
+
+<footer class="band">
+<div class="wrap">
+<p style="margin:0"><b>Digital CV:</b> <a href="https://chaitukotaru12.github.io/visual-cv/">chaitukotaru12.github.io/visual-cv</a></p>
+<p style="margin:6px 0 0">Hyderabad, India · <a href="https://www.linkedin.com/in/chaitanyakotaruitsmechaitu">LinkedIn</a> · Repositories: <a href="https://github.com/chaitukotaru12/payment-specialist-agent">Payment Specialist Agent</a>, <a href="https://github.com/chaitukotaru12/propa-prototype">ProPa</a>, <a href="https://github.com/chaitukotaru12/ABIA-Sales-Intelligence-Agent">ABIA</a>, <a href="https://github.com/chaitukotaru12/vcta-virtual-clinical-trial-agent">VCTA</a></p>
+<p class="note" style="margin:8px 0 0">Figures for portfolio size and savings are as reported in my CV. Prototype and agent results are from synthetic data; Payment Specialist Agent figures come from its synthetic demo set and contract answer key. AAH classifications are proposals pending domain-expert confirmation.</p>
+</div>
+</footer>
+
+</body>
+</html>
